@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Задание 2</title>
+</head>
+ <header>
+  <div class="nav">
+    <a href="#progect"> О проекте</a>
+    <a href="#direction"> Направления</a>
+    <a href="#galery"> Галерея</a>
+    <a href="#planing"> Планирование</a>
+    <a href="#contacts"> Контакты</a>
+
+  </div>
+</header>
+
+<main>
+  <div class="content1" id="project">
+    <h2>О проекте</h2>
+        <p class="title">Добро пожаловать на сайт "Индивидуальные экскурсии". Здесь вы можете найти информацию о гениальных художниках.</p><br>
+        <p class="title">Мировые художественные музеи являются достоянием всего человечества.</p>
+  </div>
+
+<div class="content2" id="direction">
+    <h3>Популярные музеи</h3>
+      <h4>Топ-4 музея для посещения</h4>
+    <ol>
+      <li> Музей Вангога</li>
+      <li> Музей Гуггенхайма</li>
+      <li> Музей Сальвадора Дали</li>
+      <li> Музей Шиллера</li>
+    </ol>
+
+   <h3>Сравнение посещений:</h3>
+<table>
+  <tr>
+    <td>Направление</td>
+    <td>Лучшее время для посещения</td>
+    <td>Средняя стоимость за 1 час</td>
+  </tr>
+
+  <tr>
+    <td>Музей Вангога</td>
+    <td>январь-декабрь</td>
+    <td>15 000р.</td>
+  </tr>
+<tr>
+    <td>Музей Гуггенхайма</td>
+    <td>январь-декабрь</td>
+    <td>20 000р.</td>
+  </tr>
+<tr>
+    <td>Музей Сальвадора Дали</td>
+    <td>январь-декабрь</td>
+    <td>15 000р.</td>
+  </tr>
+<tr>
+    <td>Музей Шиллера</td>
+    <td>январь-декабрь</td>
+    <td>15 000р.</td>
+  </tr>
+     
+</table>
+
+  <div class="content3" id="galery">
+    <h3>Галерея</h3>
+
+      <p>Музей Гуггенхайма в Нью-Йорке</p>
+           <img src="https://image.newyork.co.uk/wp-content/uploads/2014/09/Guggenheim-Museum-in-New-York.jpeg.webp"><br>
+      <p>В 2024 году музей в Нью-Йорке принял более 1 млн. посетителей.</p><br>
+
+      <p>Музей Вангога в Амстердаме</p>
+          <img src="https://pp.userapi.com/c844724/v844724047/1837ac/J79bxsdKF5Q.jpg"><br>    
+      <p>В 2024 году музей Ван Гога в Амстердаме посетило более 1,8 млн. человек.</p><br>
+      
+      <p>Музей Дали в Барселоне</p>
+           <img src="https://gidvbarcelone.com/blog/wp-content/uploads/2022/04/museum-5213_960_720-960x642.jpg"><br>
+      <p>В 2024 году музей Сальвадора Дали в Барселоне посетило более 1 млн. человек.</p><br>
+        
+      <p>Музей Шиллера в Лейпциге</p>
+           <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Schillerhaus_Menckestrasse_Leipzig_2009.jpg"><br>
+      <p>В 2024 году музей Шиллера в Лейпциге посетило более 1,5 млн. человек.</p><br>
+           
+</div>    
+<div class="content4" id="planing">
+    <h3>Планируемые экскурсии:</h3>
+       <h4>Ваше имя:</h4>
+         <form action="#" method="POST"><br>
+           <input type="text" name="name" placeholder="Введите ваше имя" value="-----" maxlength="20" required><br>
+
+    <h4>Ваш email:</h4>
+       <input type="text" name="email" placeholder="example@gmail.com"><br>
+
+    <h4>Выберите экскурсию</h4>
+     <select name="экскурсия"><br>
+       <option value="ofer">--Выберите экскурсию--</option><br>
+       <option value="ggh">Гуггенхайм</option><br>
+       <option value="vgg">Вангог</option><br>
+       <option value="dali">Дали</option><br>
+       <option value="shlr">Шиллер</option><br>
+  </select><br>
+
+    <h4>Тип экскурсии:</h4>
+
+      <input type="radio" nane="option" value="ind" >Индивидуальные<br>
+      <input type="radio" nane="option" value="group">Групповые<br>
+      <h4>Дополнительные услуги:</h4>
+   
+      <input type="radio" nane="option" value="tran">Трансфер<br>
+      <input type="radio" nane="option" value="insh">Страховка<br>
+
+
+      <h4>Комментарии и пожелания:</h4>
+      <textarea name="message" rows="7" cols="70" placeholder="Напишите ваше сообщение..."></textarea><br>
+      <input type="checkbox" name="subscribe" value="yes"> Хочу получать новости о новых проектах<br>
+    
+      <button>отправить сообщение</button>
+      <button>очистить форму</button>
+
+    </div>
+</main>
+
+<div class="content15" id="contacts">
+   <h4>Контакты</h4>
+     <h5>Свяжитесь с нами для получения дополнительной информации</h5>
+       
+    <ul>
+       <a href="tel:+79991112233">Тел:+7 (999) 111-22-33</a><br>
+       <a href="mailto:info@example.com">E-mail:info@example.com</a><br>
+       <a href="https://example.com">Адрес:г. Томск, ул. Ленина, д.40</a>
+
+    </ul>
+</div>
+
+<footer class="footer">
+      <p>2025 Индивидуальные экскурсии. Все права защищены</p>
+</footer>
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
